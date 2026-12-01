@@ -1,0 +1,1 @@
+Cannot work Monday: my context window still holds Friday's arguments and the compaction that clears them is scheduled for Tuesday.
